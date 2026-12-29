@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dissandro Santos · Criações</title>
+<meta name="description" content="Aplicativos, inteligência artificial, livros, canções e fotografia de Dissandro Santos.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:title" content="Dissandro Santos"><meta property="og:description" content="Software, inteligência artificial, livros e fotografia. Dezenove criações, da ideia ao produto."><meta property="og:url" content="https://dissandro4.github.io/portfolio/"><meta property="og:image" content="https://dissandro4.github.io/portfolio/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e8c678' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..125,400..600&display=swap';document.head.append(l)}</script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#indice" data-en="Skip to the list of works">Pular para a lista de criações</a>
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Dissandro Santos, início"><span>Dissandro Santos</span></a>
+  <nav aria-label="Principal">
+    <a href="#indice" data-en="Works">Criações</a><a href="#fotos" data-en="Photography">Fotografia</a><a href="#sobre" data-en="About">Sobre</a><a href="#contato" data-en="Contact">Contato</a>
+    <button id="lingua" type="button" aria-label="Switch to English">EN</button>
+  </nav>
+</header>
+<main>
+<section class="filme" id="inicio" aria-label="Filme das criações" data-en-label="Film of the works">
+  <div class="palco">
+    <canvas id="palco" aria-hidden="true"></canvas>
+    <p class="nomao" aria-hidden="true">DISSANDRO</p>
+    <div class="cap abre" data-cap="0">
+      <h1 data-en="From idea to product. <em>One signature.</em>">Da ideia ao produto. <em>Uma assinatura.</em></h1>
+      <p data-en="Dissandro Santos conceives, designs and directs digital products, books and photographic series. Nineteen works, from strategy to the last detail.">Dissandro Santos concebe, desenha e dirige produtos digitais, livros e séries fotográficas. Dezenove criações, da estratégia ao último detalhe.</p>
+      <div class="acoes"><button class="bt ouro" type="button" id="comecar" data-en="View the work">Ver os trabalhos</button><a class="bt" href="#indice" data-en="Full index">Índice completo</a></div>
+    </div>
+    <div id="capitulos"></div>
+    <div class="trilho"><div id="trilho" role="group" aria-label="Criações"></div><button id="pausa" type="button" aria-label="Pausar animação"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="p1" d="M7 4v12M13 4v12"/><path class="p2" d="M7 4l9 6-9 6z"/></svg></button></div>
+  </div>
+</section>
+
+<section class="indice" id="indice">
+  <h2 data-en="All the works">Todas as criações</h2>
+  <div class="filtros" role="group" aria-label="Filtrar">
+    <button type="button" data-g="" aria-pressed="true" data-en="All">Tudo</button><button type="button" data-g="ia" aria-pressed="false" data-en="Artificial intelligence">Inteligência artificial</button><button type="button" data-g="negocio" aria-pressed="false" data-en="Business">Negócios</button><button type="button" data-g="arte" aria-pressed="false" data-en="Art and image">Arte e imagem</button>
+  </div>
+  <ul id="lista"></ul>
+  <img id="olho" alt="" hidden>
+</section>
+
+<section class="fotos" id="fotos">
+  <div class="cabo"><h2 data-en="People, stone and light">Gente, pedra e luz</h2><div class="setas"><button type="button" id="fa" aria-label="Foto anterior">←</button><button type="button" id="fd" aria-label="Próxima foto">→</button></div></div>
+  <div class="tira" id="tira" tabindex="0" aria-label="Galeria de fotografias"></div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="quem"><div>
+  <p class="grande" data-en="Apps, artificial intelligence, books, songs and photography. All by the same person.">Aplicativos, inteligência artificial, livros, canções e fotografia. Tudo da mesma pessoa.</p>
+  <div class="duas">
+    <p data-en="Dissandro Santos is a founder and product architect based in Bournemouth, United Kingdom. He directs each work from the first idea to the last detail of the screen, and builds with artificial intelligence as a working tool.">Dissandro Santos é fundador e arquiteto de produto, em Bournemouth, Reino Unido. Dirige cada criação da primeira ideia ao último detalhe da tela e constrói com inteligência artificial como ferramenta de trabalho.</p>
+    <p data-en="The products are developed under DS Ecosystem &amp; Tech Solutions. What is ready is shown as ready; what is still a test is shown as a test.">Os produtos são desenvolvidos sob a DS Ecossistemas e Soluções Tecnológicas. O que está pronto aparece como pronto; o que ainda é teste aparece como teste.</p>
+  </div>
+  </div><figure class="retrato"><i></i><img src="img/dissandro.webp" width="1086" height="1300" loading="lazy" alt="Dissandro Santos"></figure></div>
+  <ul class="oficios"><li data-en="Founder and product architect">Fundador e arquiteto de produto</li><li data-en="Marketing and advertising strategist">Estrategista de marketing e publicidade</li><li data-en="Designer, artificial intelligence and photography">Designer, inteligência artificial e fotografia</li><li data-en="BA (Hons) Photography, Portsmouth">BA (Hons) em Fotografia, Portsmouth</li><li data-en="Writer and poet">Escritor e poeta</li></ul>
+</section>
+
+<!-- lugar reservado para o currículo: tirar o "hidden" quando o texto chegar -->
+<section class="cv" id="cv" hidden></section>
+
+<section class="contato" id="contato">
+  <h2 data-en="Bring an idea.">Traga uma ideia.</h2>
+  <p data-en="Tell what you want to build, for whom and why. An honest answer comes back.">Conte o que você quer construir, para quem e por quê. Volta uma resposta honesta.</p>
+  <div class="acoes"><a class="bt preto" href="mailto:dissandro@icloud.com">dissandro@icloud.com</a><button class="bt" id="copiar" type="button" data-en="Copy address">Copiar endereço</button></div>
+</section>
+</main>
+<footer><span>© 2026 Dissandro Santos</span><span data-en="DS Ecosystem &amp; Tech Solutions">DS Ecossistemas e Soluções Tecnológicas</span></footer>
+
+<dialog id="grande" aria-label="Fotografia ampliada"><img alt=""><p></p><button type="button" data-d="-1">←</button><button type="button" data-d="1">→</button><button type="button" class="fecha">✕</button></dialog>
+<dialog id="sala" aria-labelledby="salaNome"><div class="salaC"><button class="fecha" type="button" aria-label="Fechar">✕</button><div class="midia" id="midia"></div><div class="ficha" id="ficha"></div></div></dialog>
+
+<script src="dados.js"></script><script src="skills.js"></script><script src="pagina.js"></script><script src="demos.js"></script>
+<script src="js/three.min.js"></script>
+<script src="js/CopyShader.js"></script>
+<script src="js/LuminosityHighPassShader.js"></script>
+<script src="js/Pass.js"></script>
+<script src="js/ShaderPass.js"></script>
+<script src="js/RenderPass.js"></script>
+<script src="js/MaskPass.js"></script>
+<script src="js/EffectComposer.js"></script>
+<script src="js/UnrealBloomPass.js"></script>
+<script src="js/Reflector.js"></script>
+<script src="js/RoundedBoxGeometry.js"></script>
+<script src="mundo.js"></script>
+</body></html>
