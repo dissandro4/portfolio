@@ -85,3 +85,5 @@ dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;m
 
 /* janela média: a frase não encosta na tela 3D */
 @media(min-width:901px) and (max-width:1400px) and (orientation:landscape){.cap:not(.abre) p{max-width:27vw}}
+
+.demo .fios{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;margin:12px 0 16px}.demo .fios button{min-height:48px;border-radius:10px;background:color-mix(in srgb,var(--f) 16%,#0b0b0c);border:1px solid var(--f);color:#fff;font-size:15px;transition:background .2s}.demo .fios button:hover{background:color-mix(in srgb,var(--f) 42%,#0b0b0c)}.demo .fios button:active{transform:scale(.96)}

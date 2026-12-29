@@ -9,7 +9,7 @@ import re
 URL='https://dissandro4.github.io/portfolio/'   # trocar aqui quando houver domínio
 s=open('index.html').read()
 s=re.sub(r'<meta name="claude:search"[^>]*>\n','',s)
-d='Software, inteligência artificial, livros e fotografia. Dezenove criações, da ideia ao produto.'
+d='Software, inteligência artificial, livros e fotografia. Vinte criações, da ideia ao produto.'
 s=s.replace('<meta name="theme-color"',f'''<meta name="robots" content="noindex">
 <meta property="og:type" content="website"><meta property="og:title" content="Dissandro Santos"><meta property="og:description" content="{d}"><meta property="og:url" content="{URL}"><meta property="og:image" content="{URL}capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e8c678' stroke-width='3'/%3E%3C/svg%3E">
