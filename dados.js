@@ -57,6 +57,7 @@ window.OBRAS=[
  frase:['Entra o total, sai pago.','Total in, paid out.'],
  mais:['A loja digita o total e mostra o código. O cliente aponta a câmera, aprova no aplicativo do próprio banco e o dinheiro vai direto para a conta da loja, sem parar no SAIPH. Ninguém digita número de cartão. O caixa só mostra Pago quando o banco confirma que o dinheiro chegou, e cada passo fica num registro lacrado: se alguém mudar uma linha antiga, a conferência acusa.','The shop types the total and shows the code. The customer points the camera, approves in their own bank app and the money goes straight to the shop account, never stopping at SAIPH. Nobody types a card number. The till only shows Paid when the bank confirms the money arrived, and every step goes into a sealed record: if someone changes an old line, the check fails.'],
  estado:['Em construção, com dinheiro de teste. Falta a autorização para operar no Reino Unido.','In development, with pretend money. Authorisation to operate in the UK is still to come.'],
+ link:['https://dissandro4.github.io/saiph/','Abrir o site','Open the site'],
  img:['saiph-capa','saiph-pago','saiph-caminho','saiph-bancos','saiph-regras']},
 {id:'flexcar',nome:'Flexcar Precision',cor:'#ffa51f',grupo:'negocio',
  tipo:['Sistema de vendas para lojas de carros','Sales system for car dealers'],
