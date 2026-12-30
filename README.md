@@ -1,6 +1,6 @@
 # Dissandro Santos · Portfólio
 
-Software, inteligência artificial, livros e fotografia. Vinte e uma criações.
+Software, inteligência artificial, livros e fotografia. Vinte e duas criações.
 
 **Ver o site:** https://dissandro4.github.io/portfolio/
 

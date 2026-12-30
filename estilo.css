@@ -94,3 +94,5 @@ dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;m
 
 .demo .card{display:grid;gap:0;padding:0;margin:0 0 14px;list-style:none}.demo .card li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff1c}.demo .card small{display:block;font-size:14px;color:#c9c4b8;margin-top:2px}.demo .mm{display:flex;align-items:center;gap:8px}.demo .mm .op{width:48px;padding:0;font-size:20px}.demo .mm output{min-width:1.4ch;text-align:center}
 @media(min-aspect-ratio:9/10){.cap[data-id=sauvap] h2{max-width:6.2ch}}
+.demo .lac{list-style:none;margin:16px 0 4px;padding:0;display:grid}.demo .lac li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid #ffffff1f;font-size:15.5px}.demo .lac code{font:14px ui-monospace,Menlo,monospace;color:#a9bdff}.demo .lac .mal{color:#ffb9ae}.demo .lac .mal code{color:#ffb9ae;text-decoration:line-through}.demo .conf{color:#ffb9ae;margin:10px 0 0}.demo .conf:empty,.demo .lac:empty{display:none}
+@media(min-width:901px){#sala .ficha{padding-right:max(84px,clamp(22px,3.4vw,60px))}}
