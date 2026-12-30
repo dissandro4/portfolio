@@ -87,3 +87,7 @@ dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;m
 @media(min-width:901px) and (max-width:1400px) and (orientation:landscape){.cap:not(.abre) p{max-width:27vw}}
 
 .demo .fios{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;margin:12px 0 16px}.demo .fios button{min-height:48px;border-radius:10px;background:color-mix(in srgb,var(--f) 16%,#0b0b0c);border:1px solid var(--f);color:#fff;font-size:15px;transition:background .2s}.demo .fios button:hover{background:color-mix(in srgb,var(--f) 42%,#0b0b0c)}.demo .fios button:active{transform:scale(.96)}
+
+/* telefone: o palco tem a altura da tela inteira e não muda quando a barra do navegador some; os textos ficam acima dela */
+@media(pointer:coarse){.filme:not(.plano) .palco{height:var(--tela,100svh)}}
+@media(pointer:coarse) and (max-aspect-ratio:9/10){.filme:not(.plano){--barra:calc(100lvh - 100svh)}.filme:not(.plano) .cap{bottom:calc(88px + var(--barra,0px))}.filme:not(.plano) .trilho{bottom:calc(14px + var(--barra,0px))}}
