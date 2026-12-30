@@ -96,3 +96,4 @@ dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;m
 @media(min-aspect-ratio:9/10){.cap[data-id=sauvap] h2{max-width:6.2ch}}
 .demo .lac{list-style:none;margin:16px 0 4px;padding:0;display:grid}.demo .lac li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid #ffffff1f;font-size:15.5px}.demo .lac code{font:14px ui-monospace,Menlo,monospace;color:#a9bdff}.demo .lac .mal{color:#ffb9ae}.demo .lac .mal code{color:#ffb9ae;text-decoration:line-through}.demo .conf{color:#ffb9ae;margin:10px 0 0}.demo .conf:empty,.demo .lac:empty{display:none}
 @media(min-width:901px){#sala .ficha{padding-right:max(84px,clamp(22px,3.4vw,60px))}}
+.demo .lac li{display:grid;grid-template-columns:minmax(0,1fr) auto}.demo .lac li>*{min-width:0;margin:0;width:auto}
